@@ -22,6 +22,8 @@ xxx
 
 ## Words with Questions  
 
+inquietude  
+
 Truculent  
 iconoclastic   
 
@@ -35,7 +37,6 @@ revel
 
 psoriasis  
 coquette  
-
 
 ## Special Words  
 
@@ -53,6 +54,16 @@ coquette
 
 ## Words Gallery  
 
+
+**malefactor, accomplice, perpetrator, mastermind**  
+**expletive, exclaim**  
+
+**officious, obnoxious, pretentious, pompous**  
+
+**albatross**, **pillory**   
+
+**lasso, noose**,   
+
 **Smarmy, lickspittle, sycophant**,   
 
 **forebode, foresight, foreclose, forestall, forethought**,   
@@ -68,6 +79,10 @@ coquette
 
 
 ## Regular Recordings  
+
+You mention the D word once in your f*cking life, you'll **rue** the day you ever met me. -    
+
+Reticulum is designed around extremely constrained and **heterogeneous** links: the same logical network can bridge low-bandwidth LoRa or packet-radio links with much faster Ethernet or Internet connections.  
 
 They were totally **smitten** with each other.   
 I said "You sure are" and quickly introduced myself lest he take offense to my **glib** remark and place a hex on me.  
@@ -115,11 +130,64 @@ With an eye on America, China is **beefing up** its AI-controlled labs.
 
 ## Words Explain   
 
-upbraid  
-pillory  
-throng  
-**clammy**  
-**calumnies**  
+scrooge  
+
+---  
+
+- **Apprehend** — to seize or understand.  
+- **Comprehend** — to grasp mentally.  
+- **Reprehend** — to criticize or rebuke.  
+- **Impregnable** — impossible to seize or capture.  
+
+---  
+
+**Upbraid**  
+   - **Definition**: To scold or criticize someone severely.  
+   - **Common Usage**: Less commonly used in daily conversation; often found in literary or formal contexts.  
+   - **Examples**:  
+     - The teacher did not hesitate to upbraid the students for their lack of effort.  
+     - He was upbraided by his manager for missing the deadline.  
+   - **Alternatives**: Rebuke, reproach, scold.  
+
+---  
+
+**Pillory**  
+   - **Definition**: A wooden framework with holes for the head and hands, used for public punishment; to expose someone to public scorn.  
+   - **Common Usage**: Less common in modern language; more often seen in historical contexts or literature.  
+   - **Examples**:  
+     - The politician was metaphorically put in the pillory after the scandal broke.  
+     - In medieval times, offenders would be placed in the pillory to be publicly humiliated.  
+   - **Alternatives**: Shame, scorn, denounce.  
+
+---  
+
+**Throng**  
+   - **Definition**: A large, densely packed crowd of people.  
+   - **Common Usage**: Fairly common in daily life, particularly in contexts related to gatherings or crowds.  
+   - **Examples**:  
+     - A throng of fans gathered outside the concert venue.  
+     - The market was filled with a throng of shoppers during the holiday season.  
+   - **Alternatives**: Crowd, multitude, swarm.  
+
+---  
+
+**Clammy**  
+   - **Definition**: Unpleasantly damp and sticky or cool to the touch.  
+   - **Common Usage**: Commonly used in daily conversation when describing weather or physical sensations.  
+   - **Examples**:  
+     - My hands felt clammy from the humidity in the air.  
+     - The clammy fog settled over the town as night fell.  
+   - **Alternatives**: Damp, moistened, sticky.  
+
+---  
+
+**Calumnies**  
+   - **Definition**: False and malicious statements meant to harm someone's reputation; slander.  
+   - **Common Usage**: Less common, often found in formal writing or discussions about defamation.  
+   - **Examples**:  
+     - The actress was devastated by the calumnies spread by tabloid magazines.  
+     - Despite the calumnies directed at him, he maintained his dignity and composure.  
+   - **Alternatives**: Slander, defamation, misrepresentation.  
 
 ---  
 
@@ -128,14 +196,14 @@ throng
    - **Common Usage**: Fairly uncommon in daily life but often encountered in literature or discussions about deceit.  
    - **Examples**:  
      - The salesman’s promise of a miraculous product was nothing but humbug.  
-     - “Bah, humbug!” declared Scrooge, dismissing the holiday spirit.  
+     - “Bah, humbug!” declared **Scrooge**, dismissing the holiday spirit.  
    - **Alternatives**: Nonsense, sham, fraud.  
 
 ---  
 
 **Marquee**  
-   - **Definition**: A large tent used for outdoor events; also refers to a sign over the entrance of a theater or building, often containing the title of a show or event.  
-   - **Common Usage**: Commonly used in event planning or when discussing theaters; permanent canopy over an entrance of a hotel etc; also found in marketing contexts.  
+   - **Definition**: A large tent used for outdoor events; also refers to a sign over the entrance of a theater or building, often containing the title of a show or event. Permanent canopy over an entrance of a hotel etc; also found in marketing contexts.   
+   - **Common Usage**: Commonly used in event planning or when discussing theaters;   
    - **Examples**:  
      - The wedding took place under a beautifully decorated marquee in the garden.  
      - The marquee at the theater displayed the names of the latest blockbuster movies.  
@@ -234,6 +302,8 @@ throng
 
 ## Conversation  
 > Words I stumbled in real life or in media format that I can recall with an imagery.  
+
+You mention the D word once in your f*cking life, you'll **rue** the day you ever met me.     
 
 You don't want to see it **treading water** for more than, say 5-year period, you want to see it appreciating.  
 

@@ -52,8 +52,6 @@ a verb word Saylor said in the end
 
 **fret, distraught, heartbroken**, **harrowing**   
 **henchman, entourage, flunky, goon, scab**  
-**malefactor, accomplice, perpetrator, mastermind**  
-**expletive, exclaim**  
 
 **prolific, proliferate, profligate**.  
 

@@ -18,7 +18,7 @@ If you try to patch this **thingamajig** and that **thingamabob** that was intro
 I know he's been **castigated** for being a, you know, a **profligate** **philanderer**. -  
 Locating, educating, and **remunerating** Bitcoin Open-Source Engineers in the Global South. -  
 He was a **congenital** liar and usually in debt. -  
-Please **elucidate** the reasons for your action. -  
+Please **elucidate** the reasons for your action.   
 What Mao can teach China about managing America. An **insurgent** power has fought the **incumbent** to a **stalemate**. -  
 Say goodbye to summer. Not just this year’s. The season is **imperilled** by climate change. It was nice while it **lasted**. -  
 Europe faces “civilisational **erasure**” as it is overrun by Muslim immigrants. That is **cobblers**. -  
@@ -28,7 +28,6 @@ words/2026/words-Aug-26.md
 **In the aftermath** of the tragedy, a **tribunal** pointed fingers at the captain, the crew, and the builders, but no one looked at the true source of the failure. -  
 It never feels **lewd** and **lecherous**. -  
 He was **affable** at one moment, **choleric** the next. -  
-**Ostracism** and sanctions have not worked. Less **squeamish** powers, such as Russia and China, are trying to pull Afghanistan into their orbit. -  
 The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket**. -  
 If you woke up with a clear head, I expect you’re one of those **priggish**, **strait-laced** Gen Zs. -  
 
@@ -66,7 +65,7 @@ An investment company had **bilked** millions of dollars from investors. -
 You ignored the tickle of logic in your brain. You are a victim of your own **malfeasance**. -  
 A strategy that requires your life and your dreams to be paid as **penance** is **a sucker's bet**. -  
 Look no further than Friday night when people celebrate freedom as the Slowlane dictatorship takes a weekend **furlough**. -  
-Before they could even pursue flying, the Wright brothers had to break free of society's **natural headwind**-the natural social conditioning that **impregnates** all young minds. -  
+Before they could even pursue flying, the Wright brothers had to break free of society's **natural headwind**-the natural social conditioning that **impregnates** all young minds.   
 Time passes, dreams die, and what remains? An old **withered** body **forlorn** for what could have been. -  
 
 ## happiness-advantage.md ##  

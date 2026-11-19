@@ -303,7 +303,7 @@ A bill to punish Putin gives too much power to Donald Trump. **Walloping** the g
 A surprising comeback in Wisconsin is a **reprieve** for Democratic moderates. The party has narrowly dodged a socialist insurgency in a crucial swing state.   
 Back in the days when Afghanistan was still a **ramshackle** democracy, I visited a hospital in **Kabul**.  
 One victim was married to a nurse, who was on duty when he arrived, horribly injured. (He is now **paraplegic**.) She was “coping”, a colleague told me, adding: “She’s one tough woman.”  
-**Ostracism** and sanctions have not worked. Less **squeamish** powers, such as Russia and China, are trying to pull Afghanistan into their orbit. -     
+**Ostracism** and sanctions have not worked. Less **squeamish** powers, such as Russia and China, are trying to pull Afghanistan into their orbit.   
 
 The world’s most influential economist is oddly **unconvincing**. Daron Acemoglu is **revered**. Why?  
 The rest of the world should **take heed of** Mr Trump’s treatment of an ally.  
