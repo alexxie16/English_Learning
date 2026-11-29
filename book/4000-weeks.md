@@ -74,7 +74,7 @@ Like the rest of us, Kafka **railed** at reality’s constraints. He was indecis
 
 > — 4. Becoming a Better Procrastinator > Page 73 · Location 927  
 
-Others find themselves years into **threadbare** marriages they actually should leave but don’t. -  
+Others find themselves years into **threadbare** marriages they actually should leave but don’t.   
 
 > — 4. Becoming a Better Procrastinator > Page 74 · Location 938  
 

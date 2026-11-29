@@ -1,7 +1,14 @@
+## words-Nov-26.md ##  
+words/2026/words-Nov-26.md  
+He had the **temerity** to ask for higher wages after only a day’s work. -  
+You mention the D word once in your f*cking life, you'll **rue** the day you ever met me. -  
+This has given rise to **rota-nannies**: teams who alternate shifts, much like oil-rig crews, for **commensurately** high pay. -  
+
 ## words-Oct-26.md ##  
 words/2026/words-Oct-26.md  
 Their quarterly meetings were **anodyne** affairs. -  
 You've allowed that boy to ride **roughshod** over you and everyone else in the city. -  
+We cannot **vacillate** on the question of the party's leadership. -  
 To **extirpate** weeds is not only to destroy their visible parts but also to pull them out by the roots. -  
 Writers must sometimes opt for being **brusque** but effective instead of sympathetic but ignored. -  
 Even his artistic **oeuvre**, though **sublime**, is **minute**. -  
@@ -18,13 +25,13 @@ If you try to patch this **thingamajig** and that **thingamabob** that was intro
 I know he's been **castigated** for being a, you know, a **profligate** **philanderer**. -  
 Locating, educating, and **remunerating** Bitcoin Open-Source Engineers in the Global South. -  
 He was a **congenital** liar and usually in debt. -  
-Please **elucidate** the reasons for your action.   
 What Mao can teach China about managing America. An **insurgent** power has fought the **incumbent** to a **stalemate**. -  
 Say goodbye to summer. Not just this year’s. The season is **imperilled** by climate change. It was nice while it **lasted**. -  
 Europe faces “civilisational **erasure**” as it is overrun by Muslim immigrants. That is **cobblers**. -  
 
 ## words-Aug-26.md ##  
 words/2026/words-Aug-26.md  
+With her **voluptuous** figure, **sparkly** stage costumes and blond **bouffant** **wigs**, she was likened by the writer Chet Flippo to the Big Rock Candy Mountain, the Depression-era symbol of abundance. -  
 **In the aftermath** of the tragedy, a **tribunal** pointed fingers at the captain, the crew, and the builders, but no one looked at the true source of the failure. -  
 It never feels **lewd** and **lecherous**. -  
 He was **affable** at one moment, **choleric** the next. -  
@@ -37,7 +44,6 @@ book/4000-weeks.md
 “I have by **sundry** people [been] horribly cheated,” fumed the iron **magnate** Ambrose Crowley. -  
 Even the greatest of builders would inevitably fail to reproduce his plans absolutely faithfully; nor would he be able to protect his creation from the **ravages** of time—from the physical decay or **marauding** armies that would eventually reduce it to dust. -  
 he finally agreed to meet a second time, but sent a telegram on the morning in question to say he wasn't coming; then he showed up anyway but acted **morose**. -  
-Others find themselves years into **threadbare** marriages they actually should leave but don’t. -  
 Which meant being constantly braced for confrontation or disaster, or **harboring** a **nebulous** sense of **foreboding**. -  
 Your finite time has been **appropriated**, without your realizing anything’s **amiss**. -  
 “a plan is just a thought.” We treat our plans as though they are a **lasso**, thrown from the present around the future, in order to bring it under our command. -  
@@ -65,7 +71,6 @@ An investment company had **bilked** millions of dollars from investors. -
 You ignored the tickle of logic in your brain. You are a victim of your own **malfeasance**. -  
 A strategy that requires your life and your dreams to be paid as **penance** is **a sucker's bet**. -  
 Look no further than Friday night when people celebrate freedom as the Slowlane dictatorship takes a weekend **furlough**. -  
-Before they could even pursue flying, the Wright brothers had to break free of society's **natural headwind**-the natural social conditioning that **impregnates** all young minds.   
 Time passes, dreams die, and what remains? An old **withered** body **forlorn** for what could have been. -  
 
 ## happiness-advantage.md ##  

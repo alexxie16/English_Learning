@@ -80,6 +80,11 @@ coquette
 
 ## Regular Recordings  
 
+You raised a gallant young man, I'm forever grateful.  
+
+
+He had the **temerity** to ask for higher wages after only a day’s work. -  
+
 You mention the D word once in your f*cking life, you'll **rue** the day you ever met me. -    
 
 Reticulum is designed around extremely constrained and **heterogeneous** links: the same logical network can bridge low-bandwidth LoRa or packet-radio links with much faster Ethernet or Internet connections.  
@@ -131,6 +136,12 @@ With an eye on America, China is **beefing up** its AI-controlled labs.
 ## Words Explain   
 
 scrooge  
+
+daft   
+
+crimp  
+
+chivy  
 
 ---  
 

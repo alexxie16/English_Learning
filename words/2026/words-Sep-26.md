@@ -161,7 +161,7 @@ Leather **vinyl** interior.
 He was a **congenital** liar and usually in debt. -    
 
 The scientist **elucidated** his theory by three simple demonstrations.  
-Please **elucidate** the reasons for your action. -    
+Please **elucidate** the reasons for your action.   
 
 A philosopher without clothes and one without books. 'I have nothing to eat,’ says he, as he stands there half-naked, ‘but I **subsist on** the **logos**.'  
 Let's **pace** the frontier.  

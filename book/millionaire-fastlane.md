@@ -171,7 +171,7 @@ This language **spells** trouble. What would have convinced me otherwise?
 Sure, I would have enjoyed a quick **romp** of fun, but what about afterward?   
 Your choices **unearth** those roads, and they are either impressive shortcuts or perilous detours.  
 Being the youngest of three siblings, you can bet I was the subject of some **vile** comments.  
-Before they could even pursue flying, the Wright brothers had to break free of society's **natural headwind**-the natural social conditioning that **impregnates** all young minds. -    
+Before they could even pursue flying, the Wright brothers had to break free of society's **natural headwind**-the natural social conditioning that **impregnates** all young minds.   
 The more **uncanny** and exceptional you strive to be, the more you need to fight through social **indoctrination**. Extraordinary wealth will require you to have extraordinary beliefs.  
 Time passes, dreams die, and what remains? An old **withered** body **forlorn** for what could have been. -    
 Escaping Human Headwind **Bloviators**.    
