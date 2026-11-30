@@ -40,6 +40,8 @@ coquette
 
 ## Special Words  
 
+**haphazardly**  
+
 **nebulous**  
 
 **stratum**  
@@ -50,10 +52,13 @@ coquette
 
 ## Verb Words  
 
+**plop**  
+
 **forgo**  
 
 ## Words Gallery  
 
+scrunch, scrounge, scrimmage,  
 
 **malefactor, accomplice, perpetrator, mastermind**  
 **expletive, exclaim**  
@@ -80,8 +85,7 @@ coquette
 
 ## Regular Recordings  
 
-You raised a gallant young man, I'm forever grateful.  
-
+You raised a **gallant** young man, I'm forever grateful.  
 
 He had the **temerity** to ask for higher wages after only a day’s work. -  
 
@@ -92,12 +96,10 @@ Reticulum is designed around extremely constrained and **heterogeneous** links: 
 They were totally **smitten** with each other.   
 I said "You sure are" and quickly introduced myself lest he take offense to my **glib** remark and place a hex on me.  
 
-You're a grub in fancy arm.  
-PLEASE: Provide Legal Exculpation And Sign Everything.   
-
+You're a **grub** in fancy arm.  
+PLEASE: Provide Legal **Exculpation** And Sign Everything.   
 
 'No way to move bytes' is the one thing FIPS can't **paper over**.  
-
 
 ### Week 45   
 
@@ -134,6 +136,8 @@ With an eye on America, China is **beefing up** its AI-controlled labs.
 
 
 ## Words Explain   
+
+temerity  
 
 scrooge  
 
@@ -258,7 +262,7 @@ chivy
    - **Examples**:  
      - The unexpected rain was enough to scupper our plans for a picnic.  
      - A power outage scuppered the final performance of the play.  
-   - **Alternatives**: Ruin, thwart, thwart.  
+   - **Alternatives**: Ruin, thwart.  
 
 ---  
 
@@ -313,6 +317,11 @@ chivy
 
 ## Conversation  
 > Words I stumbled in real life or in media format that I can recall with an imagery.  
+
+When you **plop your butt** on the recliner and **maul through** a can of **Pringles**, you choose pleasure now **in lieu of** pain later.   
+
+You raised a **gallant** young man, I'm forever grateful.  
+You're a **grub** in fancy arm.  
 
 You mention the D word once in your f*cking life, you'll **rue** the day you ever met me.     
 

@@ -12,7 +12,6 @@ We cannot **vacillate** on the question of the party's leadership. -
 To **extirpate** weeds is not only to destroy their visible parts but also to pull them out by the roots. -  
 Writers must sometimes opt for being **brusque** but effective instead of sympathetic but ignored. -  
 Even his artistic **oeuvre**, though **sublime**, is **minute**. -  
-While I am not the first to **chafe at** their combination of messianism, contempt for ordinary consumers. -  
 Anthropic’s IPO Prospectus Is a Fucking **Doozy**. -  
 But that sentiment is **pallid** compared with the anger now directed at Manchester City, which broke spending rules to become England’s most successful team, an independent commission **alleges**. -  
 If your moral calculations depend on predicting what the world will be like in the year 2300, there is a good chance they will be **hooey**. -  
@@ -26,7 +25,6 @@ I know he's been **castigated** for being a, you know, a **profligate** **philan
 Locating, educating, and **remunerating** Bitcoin Open-Source Engineers in the Global South. -  
 He was a **congenital** liar and usually in debt. -  
 What Mao can teach China about managing America. An **insurgent** power has fought the **incumbent** to a **stalemate**. -  
-Say goodbye to summer. Not just this year’s. The season is **imperilled** by climate change. It was nice while it **lasted**. -  
 Europe faces “civilisational **erasure**” as it is overrun by Muslim immigrants. That is **cobblers**. -  
 
 ## words-Aug-26.md ##  
@@ -36,18 +34,14 @@ With her **voluptuous** figure, **sparkly** stage costumes and blond **bouffant*
 It never feels **lewd** and **lecherous**. -  
 He was **affable** at one moment, **choleric** the next. -  
 The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket**. -  
-If you woke up with a clear head, I expect you’re one of those **priggish**, **strait-laced** Gen Zs. -  
 
 ## 4000-weeks.md ##  
 book/4000-weeks.md  
-“in a new kind of everlasting present”—an anxious limbo of social media scrolling and **desultory** Zoom calls and **insomnia**, in which it felt impossible to make meaningful plans, or even to clearly picture life beyond the end of next week. -  
 “I have by **sundry** people [been] horribly cheated,” fumed the iron **magnate** Ambrose Crowley. -  
-Even the greatest of builders would inevitably fail to reproduce his plans absolutely faithfully; nor would he be able to protect his creation from the **ravages** of time—from the physical decay or **marauding** armies that would eventually reduce it to dust. -  
 he finally agreed to meet a second time, but sent a telegram on the morning in question to say he wasn't coming; then he showed up anyway but acted **morose**. -  
 Which meant being constantly braced for confrontation or disaster, or **harboring** a **nebulous** sense of **foreboding**. -  
 Your finite time has been **appropriated**, without your realizing anything’s **amiss**. -  
 “a plan is just a thought.” We treat our plans as though they are a **lasso**, thrown from the present around the future, in order to bring it under our command. -  
-But a more **surreptitious** form of the same attitude has also infected your friend who always seems to be training for a 10K, yet who’s apparently incapable of just going for a run. -  
 Not just because we spend so much time feeling frustrated, but because **chivying** the world to move faster is frequently counterproductive anyway. -  
 There were **long moments**, as I **squirmed** in my seat at the Harvard Art Museum during the assignment, when I’d willingly have done countless things I usually can’t stand. -  
 Who was flying over the American Midwest on a business trip, reading a book, when she was **accosted** by a thought: “I hate my life.” -  
@@ -61,12 +55,9 @@ The political correctness movement has some **untoward** side effects. -
 
 ## bitcoin-standard.md ##  
 book/bitcoin-standard.md  
-Blockchains with their own currency, such as Bitcoin, exist **orthogonally** to the law; -  
 
 ## millionaire-fastlane.md ##  
 book/millionaire-fastlane.md  
-All I can be is that creepy **munchkin** pointing off in the distance with a **stern** directive, “Follow the yellow brick road.” -  
-When you **plop your butt** on the recliner and **maul through** a can of **Pringles**, you choose pleasure now **in lieu of** pain later. -  
 An investment company had **bilked** millions of dollars from investors. -  
 You ignored the tickle of logic in your brain. You are a victim of your own **malfeasance**. -  
 A strategy that requires your life and your dreams to be paid as **penance** is **a sucker's bet**. -  

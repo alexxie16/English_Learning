@@ -170,7 +170,7 @@ Two groups, either **opposition** or **apathy**.
 His energy, warmth, and curiosity **envelop** you like a blanket.  
 CLARITY Act **cloture** vote failed. The air is coming out of the August Bitcoin balloon.  
 
-While I am not the first to **chafe at** their combination of messianism, contempt for ordinary consumers. -    
+While I am not the first to **chafe at** their combination of messianism, contempt for ordinary consumers.   
 
 Anthropic’s IPO Prospectus Is a Fucking **Doozy**. -    
 You know, something exactly **akin to** the “**rapture**” events that religious cultists believe are coming.  

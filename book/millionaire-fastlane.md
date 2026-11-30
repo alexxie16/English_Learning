@@ -22,7 +22,7 @@ This **dictation** is a **decree** to **trade life, for life**.
 I present the Fastlane with **brash** cynicism.  
 Had I chosen the **preordained road**, “Get Rich Slow,” my dreams would be on life-support, likely replaced with an alarm clock and a heavy morning commute.  
 How about your dreams? Do they need **resuscitation**?  
-All I can be is that creepy **munchkin** pointing off in the distance with a **stern** directive, “Follow the yellow brick road.” -    
+All I can be is that creepy **munchkin** pointing off in the distance with a **stern** directive, “Follow the yellow brick road.”   
 
 ## PART 1: Wealth in a Wheelchair… “Get Rich Slow” is Get Rich Old  
 
@@ -82,7 +82,7 @@ This old **equivocation** becomes the **torchbearer** to their poorness. And sin
 We have become a nation where **unfettered** spending and **material extravagance** write our **obituaries** in the ink of stress.  
 If you're **held hostage** to your lifestyle, you aren't wealthy, because you lack freedom.  
 Sure you can **assuage** affordability and make **outlandish** arguments, often starting with… “I can afford this as long as …  
-When you **plop your butt** on the recliner and **maul through** a can of **Pringles**, you choose pleasure now **in lieu of** pain later. -  
+When you **plop your butt** on the recliner and **maul through** a can of **Pringles**, you choose pleasure now **in lieu of** pain later.   
 You're their prey and the **peddlers** don't care if you can afford it or not.   
 While Joe is killing **ogres** and wizards in the latest dungeon of doom.  
 “Rich people got lucky” is a Sidewalker's **creed** and a **disempowering** belief that strips you of your free will.  

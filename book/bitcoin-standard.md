@@ -63,5 +63,5 @@ Non‐ Bitcoin digital currencies are, **in the aggregate**, easy money.
 But it appears **patently clear** that they cannot compete with Bitcoin on being trustless digital cash.  
 putting transactions into blocks which are chained together to form the ledger—can somehow be deployed to solve or improve economic or social problems, or even “revolutionize” them, as is the **wont** of every **newfangled** overhyped toy invented these days.  
 If we **strip away** the **trappings** of decentralization, proof‐ of‐ work verification, mining, and trustlessness...  
-Blockchains with their own currency, such as Bitcoin, exist **orthogonally** to the law; -  
+Blockchains with their own currency, such as Bitcoin, exist **orthogonally** to the law;   
 

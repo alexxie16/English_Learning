@@ -248,7 +248,7 @@ German politics is fragmenting, **fraying** and radicalising.
 
 South Africa is at risk of becoming a **mafia state**.  
 Soaring bond yields, **gaping deficits** and towering debts: what could go wrong?  
-Say goodbye to summer. Not just this year’s. The season is **imperilled** by climate change. It was nice while it **lasted**. -  
+Say goodbye to summer. Not just this year’s. The season is **imperilled** by climate change. It was nice while it **lasted**.   
 
 Does it have anything to do with the fact that younger men tend to be a bit **overbearing** and **short tempered**?  
 

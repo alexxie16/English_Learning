@@ -311,7 +311,7 @@ The rest of the world should **take heed of** Mr Trump’s treatment of an ally.
 The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket**. -  
 
 Mexico’s president stops **turning the other cheek**.  
-If you woke up with a clear head, I expect you’re one of those **priggish**, **strait-laced** Gen Zs. -    
+If you woke up with a clear head, I expect you’re one of those **priggish**, **strait-laced** Gen Zs.   
 Although this might seem a last hedonistic **hurrah**, our report suggests an unhappy reason for oldies **misbehaving**.  
 Baby-boomers are **loaded**. Why are they so stingy?  
 If inflation made you **gawk at** your latest dinner bill, spare a thought for the restaurant’s owners.  

@@ -8,7 +8,7 @@ To see if we can’t discover, or recover, some ways of thinking about time that
 
 > — Page 9 · Location 60  
 
-“in a new kind of everlasting present”—an anxious limbo of social media scrolling and **desultory** Zoom calls and **insomnia**, in which it felt impossible to make meaningful plans, or even to clearly picture life beyond the end of next week. -  
+“in a new kind of everlasting present”—an anxious limbo of social media scrolling and **desultory** Zoom calls and **insomnia**, in which it felt impossible to make meaningful plans, or even to clearly picture life beyond the end of next week.   
 
 > — Page 11 · Location 93  
 
@@ -54,7 +54,7 @@ The third principle is to resist the **allure** of **middling priorities**.
 
 > — 4. Becoming a Better Procrastinator > Page 69 · Location 867  
 
-Even the greatest of builders would inevitably fail to reproduce his plans absolutely faithfully; nor would he be able to protect his creation from the **ravages** of time—from the physical decay or **marauding** armies that would eventually reduce it to dust. -    
+Even the greatest of builders would inevitably fail to reproduce his plans absolutely faithfully; nor would he be able to protect his creation from the **ravages** of time—from the physical decay or **marauding** armies that would eventually reduce it to dust.   
 
 > — 4. Becoming a Better Procrastinator > Page 71 · Location 896  
 
@@ -128,7 +128,7 @@ There is no little pocket, **situated** outside of life, [to which we could] ste
 
 > — 8. You Are Here > Page 121 · Location 1574  
 
-But a more **surreptitious** form of the same attitude has also infected your friend who always seems to be training for a 10K, yet who’s apparently incapable of just going for a run. -      
+But a more **surreptitious** form of the same attitude has also infected your friend who always seems to be training for a 10K, yet who’s apparently incapable of just going for a run.   
 
 > — 9. Rediscovering Rest > Page 123 · Location 1599  
 
