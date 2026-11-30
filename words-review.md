@@ -35,6 +35,13 @@ It never feels **lewd** and **lecherous**. -
 He was **affable** at one moment, **choleric** the next. -  
 The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket**. -  
 
+## quit.md ##  
+book/quit.md  
+Worse yet, how are we supposed to learn if, when we do see them, we view them negatively, as people not worthy of our admiration, as cowards or **poltroons**? -  
+Despite the way grit and quit have been **pitted against** each other, they are actually two sides of the exact same decision. -  
+When it comes to these types of public works projects, sunk cost is a familiar **refrain**. -  
+It's been repeatedly demonstrated that goals that are both challenging and specific get you to work harder and are more effective than goals that are more **amorphous** and general. -  
+
 ## 4000-weeks.md ##  
 book/4000-weeks.md  
 “I have by **sundry** people [been] horribly cheated,” fumed the iron **magnate** Ambrose Crowley. -  
@@ -52,9 +59,6 @@ Anything could happen, from an urgent email that **scuppers** your plans for the
 ## guide-to-good-life.md ##  
 book/guide-to-good-life.md  
 The political correctness movement has some **untoward** side effects. -  
-
-## bitcoin-standard.md ##  
-book/bitcoin-standard.md  
 
 ## millionaire-fastlane.md ##  
 book/millionaire-fastlane.md  

@@ -40,6 +40,8 @@ coquette
 
 ## Special Words  
 
+**amorphous**  
+
 **haphazardly**  
 
 **nebulous**  
@@ -58,7 +60,9 @@ coquette
 
 ## Words Gallery  
 
-scrunch, scrounge, scrimmage,  
+**snotty, snobby, snob**  
+
+**scrunch, scrounge, scrimmage**,  
 
 **malefactor, accomplice, perpetrator, mastermind**  
 **expletive, exclaim**  
@@ -84,6 +88,13 @@ scrunch, scrounge, scrimmage,
 
 
 ## Regular Recordings  
+
+
+
+I’m **torn on** whether or not to recommend this book.  
+Although the novel initially received **lukewarm** critical and commercial reception, it has since become **highly acclaimed** and is widely recognized as McCarthy's **magnum opus** and one of the greatest American novels of all time.  
+
+Despite the triviality of what I was learning, the Chinese security services still **snooped on** me. My host family received an aggressive call from the police demanding to know exactly what this foreigner was up to on their patch.  
 
 You raised a **gallant** young man, I'm forever grateful.  
 
@@ -313,7 +324,6 @@ chivy
      - It was getting late, so we decided it was time to vamoose.  
      - The cat vamoosed as soon as it heard the doorbell.  
    - **Alternatives**: Depart, leave, scram.  
-
 
 ## Conversation  
 > Words I stumbled in real life or in media format that I can recall with an imagery.  
