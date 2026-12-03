@@ -89,6 +89,7 @@ coquette
 
 ## Regular Recordings  
 
+We can't just **paper over** the problem.  
 
 
 I’m **torn on** whether or not to recommend this book.  
