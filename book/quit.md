@@ -98,23 +98,23 @@ As that prosperity spread, much of the Inland Empire transitioned from farms and
 
 > Highlight(orange) - Page 77 · Location 1390  
 
-They were the embodiment of so much work and so many smart, well-timed decisions.  
+They were the **embodiment** of so much work and so many smart, well-timed decisions.  
 
 > Highlight(orange) - Page 79 · Location 1408  
 
-If he didn't have an opportunity to jettison ABC and profit from a position in Sage, he certainly had the chance afterward to get out on the favorable terms offered by Fred Meyer.  
+If he didn't have an opportunity to **jettison** ABC and profit from a position in Sage, he certainly had the chance afterward to get out on the favorable terms offered by Fred Meyer.  
 
 > Highlight(orange) - Page 80 · Location 1423  
 
-Staw came of age during the Vietnam War and viewed the U.S. involvement in that conflict as a paradigmatic example of how easy it is to get stuck in things once we've started them.  
+Staw came of age during the Vietnam War and viewed the U.S. involvement in that conflict as a **paradigmatic** example of how easy it is to get stuck in things once we've started them.  
 
 > Highlight(orange) - Page 80 · Location 1424  
 
-He saw the U.S. involvement in the Vietnam War as a living, breathing, high-stakes, slow-motion train wreck of an example of our inability to quit.  
+He saw the U.S. involvement in the Vietnam War as a living, breathing, high-stakes, **slow-motion train wreck** of an example of our inability to quit.  
 
 > Highlight(orange) - Page 82 · Location 1463  
 
-Unbeknownst to the participants in the study, there was no dictionary so the wait would be indefinite.  
+**Unbeknownst** to the participants in the study, there was no dictionary so the wait would be indefinite.  
 
 > Highlight(orange) - Page 83 · Location 1477  
 
@@ -142,7 +142,7 @@ When it comes to these types of public works projects, sunk cost is a familiar *
 
 > Highlight(orange) - Page 128 · Location 2115  
 
-When we butt up against a hard problem we can't solve, we have a tendency to turn to pedestal-building rather than choosing to quit.  
+When we **butt up against** a hard problem we can't solve, we have a tendency to turn to **pedestal-building** rather than choosing to quit.  
 
 ### Section III: Identity and Other Impediments  
 
@@ -150,21 +150,21 @@ When we butt up against a hard problem we can't solve, we have a tendency to tur
 
 > Highlight(orange) - Page 174 · Location 2764  
 
-The analysts escalated their commitment to their extreme position, despite the information that actual results were not bearing out the forecast.  
+The analysts escalated their commitment to their extreme position, despite the information that actual results were not **bearing out** the forecast.  
 
 #### Chapter 9: Find Someone Who Loves You but Doesn't Care About Hurt Feelings  
 
 > Highlight(orange) - Page 180 · Location 2858  
 
-You are likely not surprised that someone of Ron Conway's stature provides enormous value by helping these founders to develop the right strategic vision, stick to it, and make it work.  
+You are likely not surprised that someone of Ron Conway's **stature** provides enormous value by helping these founders to develop the right strategic vision, stick to it, and make it work.  
 
 > Highlight(orange) - Page 182 · Location 2883  
 
-"This is just a rough patch." "We just need to finish the next version of the build."  
+"This is just a **rough patch**." "We just need to finish the next version of the build."  
 
 > Highlight(orange) - Page 183 · Location 2895  
 
-The deftness of Conway's approach is that he's able to take founders who are facing down the decision, who are less rational because they're in it, and refocus their attention on some point in the future.  
+The **deftness** of Conway's approach is that he's able to take founders who are facing down the decision, who are less rational because they're in it, and refocus their attention on some point in the future.  
 
 > Highlight(orange) - Page 186 · Location 2941  
 
