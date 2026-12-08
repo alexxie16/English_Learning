@@ -22,22 +22,6 @@ xxx
 
 ## Words with Questions  
 
-inquietude  
-
-Truculent  
-iconoclastic   
-
-mealy   
-smirch  
-
-brandish  
-gypsum  
-cajole  
-revel  
-
-psoriasis  
-coquette  
-
 ## Special Words  
 
 **amorphous**  
@@ -89,8 +73,7 @@ coquette
 
 ## Regular Recordings  
 
-We can't just **paper over** the problem.  
-
+We can't just **paper over** the problem. -    
 
 I’m **torn on** whether or not to recommend this book.  
 Although the novel initially received **lukewarm** critical and commercial reception, it has since become **highly acclaimed** and is widely recognized as McCarthy's **magnum opus** and one of the greatest American novels of all time.  
@@ -103,12 +86,11 @@ He had the **temerity** to ask for higher wages after only a day’s work. -
 
 You mention the D word once in your f*cking life, you'll **rue** the day you ever met me. -    
 
-Reticulum is designed around extremely constrained and **heterogeneous** links: the same logical network can bridge low-bandwidth LoRa or packet-radio links with much faster Ethernet or Internet connections.  
+Reticulum is designed around extremely constrained and **heterogeneous** links: the same logical network can bridge low-bandwidth LoRa or packet-radio links with much faster Ethernet or Internet connections. -    
 
-They were totally **smitten** with each other.   
-I said "You sure are" and quickly introduced myself lest he take offense to my **glib** remark and place a hex on me.  
+I said "You sure are" and quickly introduced myself lest he take offense to my **glib** remark and **place a hex on** me. -    
 
-You're a **grub** in fancy arm.  
+You're a **grub** in fancy arm. -    
 PLEASE: Provide Legal **Exculpation** And Sign Everything.   
 
 'No way to move bytes' is the one thing FIPS can't **paper over**.  
@@ -133,7 +115,6 @@ I'm just so **chuffed** - that's all I can say.
 
 We have beaks, we can swim, instead of **scrounging off** of others, you know, maybe we could...  
 
-
 ### Economist Newsletter  
 
 
@@ -148,18 +129,6 @@ With an eye on America, China is **beefing up** its AI-controlled labs.
 
 
 ## Words Explain   
-
-temerity  
-
-scrooge  
-
-daft   
-
-crimp  
-
-chivy  
-
----  
 
 - **Apprehend** — to seize or understand.  
 - **Comprehend** — to grasp mentally.  
