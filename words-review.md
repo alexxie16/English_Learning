@@ -1,7 +1,11 @@
 ## words-Nov-26.md ##  
 words/2026/words-Nov-26.md  
+We can't just **paper over** the problem. -  
 He had the **temerity** to ask for higher wages after only a day’s work. -  
 You mention the D word once in your f*cking life, you'll **rue** the day you ever met me. -  
+Reticulum is designed around extremely constrained and **heterogeneous** links: the same logical network can bridge low-bandwidth LoRa or packet-radio links with much faster Ethernet or Internet connections. -  
+I said "You sure are" and quickly introduced myself lest he take offense to my **glib** remark and **place a hex on** me. -  
+You're a **grub** in fancy arm. -  
 This has given rise to **rota-nannies**: teams who alternate shifts, much like oil-rig crews, for **commensurately** high pay. -  
 
 ## words-Oct-26.md ##  
@@ -11,11 +15,9 @@ You've allowed that boy to ride **roughshod** over you and everyone else in the 
 We cannot **vacillate** on the question of the party's leadership. -  
 To **extirpate** weeds is not only to destroy their visible parts but also to pull them out by the roots. -  
 Writers must sometimes opt for being **brusque** but effective instead of sympathetic but ignored. -  
-Even his artistic **oeuvre**, though **sublime**, is **minute**. -  
 Anthropic’s IPO Prospectus Is a Fucking **Doozy**. -  
 But that sentiment is **pallid** compared with the anger now directed at Manchester City, which broke spending rules to become England’s most successful team, an independent commission **alleges**. -  
 If your moral calculations depend on predicting what the world will be like in the year 2300, there is a good chance they will be **hooey**. -  
-Saddam Hussein had been captured **skulking** in a **spider hole**. -  
 
 ## words-Sep-26.md ##  
 words/2026/words-Sep-26.md  
@@ -39,12 +41,10 @@ The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket*
 book/quit.md  
 Worse yet, how are we supposed to learn if, when we do see them, we view them negatively, as people not worthy of our admiration, as cowards or **poltroons**? -  
 Despite the way grit and quit have been **pitted against** each other, they are actually two sides of the exact same decision. -  
-When it comes to these types of public works projects, sunk cost is a familiar **refrain**. -  
 It's been repeatedly demonstrated that goals that are both challenging and specific get you to work harder and are more effective than goals that are more **amorphous** and general. -  
 
 ## 4000-weeks.md ##  
 book/4000-weeks.md  
-“I have by **sundry** people [been] horribly cheated,” fumed the iron **magnate** Ambrose Crowley. -  
 he finally agreed to meet a second time, but sent a telegram on the morning in question to say he wasn't coming; then he showed up anyway but acted **morose**. -  
 Which meant being constantly braced for confrontation or disaster, or **harboring** a **nebulous** sense of **foreboding**. -  
 Your finite time has been **appropriated**, without your realizing anything’s **amiss**. -  

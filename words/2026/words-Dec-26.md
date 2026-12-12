@@ -40,6 +40,10 @@ coquette
 
 ## Special Words  
 
+**credible**  
+
+**skeptic, critic**  
+
 **acumen**  
 
 **tempo**  
@@ -54,7 +58,7 @@ coquette
 
 ## Words Gallery  
 
-dalliance, affair, sordid, infidelity, scandalous,   
+**dalliance, affair, sordid, infidelity, scandalous**,   
 
 **Syllabus, curriculum, pedagogy**  
 
@@ -66,6 +70,14 @@ dalliance, affair, sordid, infidelity, scandalous,
 
 ## Regular Recordings  
 
+You’re rude and **uncouth** and **presumptuous**.   
+
+I like thinking financial market just like **brass tacks**.  
+
+That is why the developers **envisage** proactively retiring P-521 if the threat becomes sufficiently serious, potentially long before the Tripwire is ever triggered.  
+
+Which made him intensely lovable as a friend, and fiercely **acerbic** and accurate as a critic of technology.  
+
 **business acumen**.   
 They were **skirting** things/topics in hearing.   
 
@@ -75,10 +87,7 @@ He could not **efface** the impression from his mind.
 
 ## Week 49  
 
-
-
 I didn't know you had company, I don't want to **impose**.  
-
 
 They were a little **abashed** about it... So they said, every one of us would be given one request.  
 
@@ -87,28 +96,91 @@ His voice was deep and **mellow**.
 
 They were totally **smitten** with each other.   
 
-
-
 ### Economist Newsletter  
 
 
 ## Words Explain   
 
-temerity  
+**Predilection**  
+   - **Definition**: A preference or special liking for something; a bias in favor of something.  
+   - **Common Usage**: Relatively uncommon in day-to-day conversation but can frequently appear in academic or formal writing.  
+   - **Examples**:  
+     - She has a predilection for classical music over modern genres.  
+     - His predilection for spicy food is well-known among his friends.  
+     - The artist's predilection for bright colors is evident in her paintings.  
+   - **Alternatives**: Preference, inclination, fondness.  
 
-scrooge  
+---  
 
-daft   
+**Dialectic**  
+   - **Definition**: A method of argument or discussion involving contradicting ideas or principles; often refers to the process of reasoning or logic.  
+   - **Common Usage**: More common in philosophical or academic contexts, not everyday conversation.  
+   - **Examples**:  
+     - The dialectic between freedom and control is a central theme in his writings.  
+     - In his lecture, he explored the dialectic of hope and despair in literature.  
+     - They engaged in a dialectic that helped clarify their opposing views.  
+   - **Alternatives**: Discourse, debate, dialogue.  
 
-crimp  
+---  
 
-chivy  
+**Temerity**  
+   - **Definition**: Excessive confidence or boldness; audacity.  
+   - **Common Usage**: Rarely used in everyday conversation; more common in literary or formal contexts.  
+   - **Examples**:  
+     - She had the temerity to challenge the established norms in her field.  
+     - His temerity in tackling the difficult issue surprised everyone.  
+     - It was sheer temerity to think he could succeed without any preparation.  
+   - **Alternatives**: Audacity, boldness, nerve.  
+
+---  
+
+**Scrooge**  
+   - **Definition**: A person who is miserly or stingy, often associated with the character Ebenezer Scrooge from Charles Dickens' "A Christmas Carol."  
+   - **Common Usage**: Commonly used in everyday language, especially around the holidays.   
+   - **Examples**:  
+     - Stop being such a scrooge and join us for the holiday party!  
+     - He acts like a scrooge when it comes to spending money on gifts.  
+     - Everyone called her a scrooge for not donating to the charity drive.  
+   - **Alternatives**: Miser, tightwad, cheapskate.  
+
+---  
+
+**Daft**  
+   - **Definition**: Silly, foolish, or lacking good sense; often used informally.  
+   - **Common Usage**: Fairly common in everyday conversation, particularly in British English.  
+   - **Examples**:  
+     - That was a daft idea, and everyone knew it wouldn’t work.  
+     - Don’t be daft; of course he’s going to help us!  
+     - She has a daft sense of humor that always makes us laugh.  
+   - **Alternatives**: Silly, foolish, insane.  
+
+---  
+
+**Crimp**  
+   - **Definition**: To press or pinch into identifiable folds; can also mean to deter or cut short something.  
+   - **Common Usage**: Not typically used in everyday conversation; more common in specific contexts like sewing or discussing plans.  
+   - **Examples**:  
+     - She decided to crimp the edges of the pie crust for a decorative finish.  
+     - His plans were crimped by the unexpected rain.  
+     - The stylist used a crimping iron to give her hair more texture.  
+   - **Alternatives**: Fold, pinch, shape.  
+
+---  
+
+**Chivy**  
+   - **Definition**: To harass or nag someone to do something; to chase or follow someone closely.  
+   - **Common Usage**: Rarely used in everyday conversation; more of a British colloquial term.  
+   - **Examples**:  
+     - He kept chivying her to finish her report before the deadline.  
+     - Stop chivying me! I’ll get it done in my own time.  
+     - She chivied the kids to get ready for school.  
+   - **Alternatives**: Nag, pester, badger.  
 
 ## Conversation  
 > Words I stumbled in real life or in media format that I can recall with an imagery.  
 
 While derivatives of “do what you love” might yield a **figment** of happiness...  
-This old equivocation becomes the torchbearer to their poorness. And since money doesn't buy happiness, why save it?  
+This old **equivocation** becomes the torchbearer to their poorness. And since money doesn't buy happiness, why save it?  
 
 
 

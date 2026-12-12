@@ -139,7 +139,7 @@ I think most **neurodivergent** people are deeply feeling people.
 
 It is sometimes hard to **muster** the positivity in the bear market **doldrums**, but zooming out to get perspective always brings it back for me.  
 
-Even his artistic **oeuvre**, though **sublime**, is **minute**. -    
+Even his artistic **oeuvre**, though **sublime**, is **minute**.   
 Suffered a major customer data breach in 2020 that leaked names and addresses of customers, a significant **lapse** for a company built on security.   
 
 **helical spring**  
@@ -226,7 +226,7 @@ China is giving its economy **a big shot in the arm**. A massive infrastructure 
 A **foiled plot** in Fairford is predictable but **puzzling**. The threat to Britain’s military bases is real, and complicated   
 Hollywood’s novel obsession with literary adaptations. Why new film and TV shows resemble a **highbrow** reading list.  
 Australia’s giant data-centre boom. Why the lucky country is striking AI **paydirt**.  
-Saddam Hussein had been captured **skulking** in a **spider hole**. -     
+Saddam Hussein had been captured **skulking** in a **spider hole**.   
 
 ## Words Explain   
 

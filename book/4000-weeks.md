@@ -22,7 +22,7 @@ You’d have been much too scared of eternal **damnation** to disobey.
 
 > — 1. The Limit-Embracing Life > Page 18 · Location 179  
 
-“I have by **sundry** people [been] horribly cheated,” fumed the iron **magnate** Ambrose Crowley. -  
+“I have by **sundry** people [been] horribly cheated,” fumed the iron **magnate** Ambrose Crowley.   
 
 > — 1. The Limit-Embracing Life > Page 24 · Location 255  
 

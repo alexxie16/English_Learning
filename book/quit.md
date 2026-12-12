@@ -132,7 +132,7 @@ But imagine how **gutsy** a politician would have to be to abandon the project, 
 
 > Highlight(orange) - Page 93 · Location 1608  
 
-When it comes to these types of public works projects, sunk cost is a familiar **refrain**. -  
+When it comes to these types of public works projects, sunk cost is a familiar **refrain**.   
 
 > Highlight(orange) - Page 103 · Location 1752  
 
