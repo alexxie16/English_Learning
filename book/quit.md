@@ -190,7 +190,7 @@ Maya Shankar's career has been **punctuated by** abrupt changes and, whether she
 
 > Highlight(orange) - Page 231 · Location 3551  
 
-It's been repeatedly demonstrated that goals that are both challenging and specific get you to work harder and are more effective than goals that are more **amorphous** and general. -  
+It's been repeatedly demonstrated that goals that are both challenging and specific get you to work harder and are more effective than goals that are more **amorphous** and general.   
 
 ### Acknowledgments  
 

@@ -93,7 +93,7 @@ Faith **unto** others, and when things don't work out as intended, blame **unto*
 when I was a teenager, my mother **chummed with** friends at a local restaurant.   
 An investment company had **bilked** millions of dollars from investors. -  
 When you **bequeath** control to others, you essentially become a **hitchhiker** with no seat belt.   
-You ignored the tickle of logic in your brain. You are a victim of your own **malfeasance**. -  
+You ignored the tickle of logic in your brain. You are a victim of your own **malfeasance**.   
 As it turns out, I was correct, and that truth **crystallized** because I chose to make financial decisions for myself. I didn't rely on the **pontificators** at CNBC who **rapaciously** declared that housing was safe.   
 Responsibility is the **forefather** to accountability, but one doesn't **evidence** the other.   
 As we dined at a restaurant she **bellyached** about the **nightmarish** **ordeal**.  
@@ -102,7 +102,7 @@ As we dined at a restaurant she **bellyached** about the **nightmarish** **ordea
 
 While the Sidewalk is **typified** by undisciplined behavior, the Slowlane's financial plan introduces responsibility and accountability into the **wealth formula**.  
 Unfortunately, millions of people have faithfully invested decades into the plan only to discover the **ugly truth**: The Slowlane is risky and **insufferably** **impotent**.  
-A strategy that requires your life and your dreams to be paid as **penance** is **a sucker's bet**. -    
+A strategy that requires your life and your dreams to be paid as **penance** is **a sucker's bet**.   
 **Banality** followed by blindness is the side effect of Slowlane institutionalization.  
 A friend recently **berated** me because I declined to go out on a Saturday night.“ Are you crazy? It's Saturday night!” he wailed.  
 Five days of **work-bondage** exchanged for two days of **unadulterated** freedom.   

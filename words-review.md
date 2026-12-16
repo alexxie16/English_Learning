@@ -31,8 +31,6 @@ Europe faces “civilisational **erasure**” as it is overrun by Muslim immigra
 
 ## words-Aug-26.md ##  
 words/2026/words-Aug-26.md  
-With her **voluptuous** figure, **sparkly** stage costumes and blond **bouffant** **wigs**, she was likened by the writer Chet Flippo to the Big Rock Candy Mountain, the Depression-era symbol of abundance. -  
-**In the aftermath** of the tragedy, a **tribunal** pointed fingers at the captain, the crew, and the builders, but no one looked at the true source of the failure. -  
 It never feels **lewd** and **lecherous**. -  
 He was **affable** at one moment, **choleric** the next. -  
 The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket**. -  
@@ -41,14 +39,12 @@ The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket*
 book/quit.md  
 Worse yet, how are we supposed to learn if, when we do see them, we view them negatively, as people not worthy of our admiration, as cowards or **poltroons**? -  
 Despite the way grit and quit have been **pitted against** each other, they are actually two sides of the exact same decision. -  
-It's been repeatedly demonstrated that goals that are both challenging and specific get you to work harder and are more effective than goals that are more **amorphous** and general. -  
 
 ## 4000-weeks.md ##  
 book/4000-weeks.md  
 he finally agreed to meet a second time, but sent a telegram on the morning in question to say he wasn't coming; then he showed up anyway but acted **morose**. -  
 Which meant being constantly braced for confrontation or disaster, or **harboring** a **nebulous** sense of **foreboding**. -  
 Your finite time has been **appropriated**, without your realizing anything’s **amiss**. -  
-“a plan is just a thought.” We treat our plans as though they are a **lasso**, thrown from the present around the future, in order to bring it under our command. -  
 Not just because we spend so much time feeling frustrated, but because **chivying** the world to move faster is frequently counterproductive anyway. -  
 There were **long moments**, as I **squirmed** in my seat at the Harvard Art Museum during the assignment, when I’d willingly have done countless things I usually can’t stand. -  
 Who was flying over the American Midwest on a business trip, reading a book, when she was **accosted** by a thought: “I hate my life.” -  
@@ -63,8 +59,6 @@ The political correctness movement has some **untoward** side effects. -
 ## millionaire-fastlane.md ##  
 book/millionaire-fastlane.md  
 An investment company had **bilked** millions of dollars from investors. -  
-You ignored the tickle of logic in your brain. You are a victim of your own **malfeasance**. -  
-A strategy that requires your life and your dreams to be paid as **penance** is **a sucker's bet**. -  
 Look no further than Friday night when people celebrate freedom as the Slowlane dictatorship takes a weekend **furlough**. -  
 Time passes, dreams die, and what remains? An old **withered** body **forlorn** for what could have been. -  
 

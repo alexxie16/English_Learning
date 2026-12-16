@@ -116,7 +116,7 @@ Worry, **at its core**, is the **repetitious** experience of a mind attempting t
 
 > — 7. We Never Really Have Time > Page 101 · Location 1291  
 
-“a plan is just a thought.” We treat our plans as though they are a **lasso**, thrown from the present around the future, in order to bring it under our command. -    
+“a plan is just a thought.” We treat our plans as though they are a **lasso**, thrown from the present around the future, in order to bring it under our command.   
 
 > — 7. We Never Really Have Time > Page 107 · Location 1378  
 

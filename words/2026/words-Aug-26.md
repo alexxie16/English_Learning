@@ -139,7 +139,7 @@ The **wisecrack** you believe is witty often is not.
 48 heavy **bronze** cannons and 16 smaller artillery arms.  
 Hundreds of **gilded** and painted **carvings** (of lions, Roman gods, emperors, and the like).  
 It came so close to **capsizing** right there at the dock that the admiral running the test aborted the procedure in fear that it would sink on the spot.  
-**In the aftermath** of the tragedy, a **tribunal** pointed fingers at the captain, the crew, and the builders, but no one looked at the true source of the failure. -    
+**In the aftermath** of the tragedy, a **tribunal** pointed fingers at the captain, the crew, and the builders, but no one looked at the true source of the failure.   
 
 > Intelligence is **on tap** now so agency is even more important  
 

@@ -40,6 +40,8 @@ coquette
 
 ## Special Words  
 
+**amorphous**  
+
 **credible**  
 
 **skeptic, critic**  
@@ -70,10 +72,18 @@ coquette
 
 ## Regular Recordings  
 
+brass, brusque, sassy,   
+
+
+Energy is the **substrate** of everything we call development.  
+
+Marcus Aurelius said, was how quickly you picked yourself up after you were **jarred** by circumstances.  
+
+### Week 51   
+
 You’re rude and **uncouth** and **presumptuous**.   
 
 I like thinking financial market just like **brass tacks**.  
-
 That is why the developers **envisage** proactively retiring P-521 if the threat becomes sufficiently serious, potentially long before the Tripwire is ever triggered.  
 
 Which made him intensely lovable as a friend, and fiercely **acerbic** and accurate as a critic of technology.  
@@ -97,6 +107,14 @@ His voice was deep and **mellow**.
 They were totally **smitten** with each other.   
 
 ### Economist Newsletter  
+
+Too many people **saunter** through life coasting in first gear and then wonder, how did I get here? -  
+Dictators often cultivate an **aura** of **infallibility**.  
+When it turned out not to be, instead of **changing course** quickly, he doubled down, sending hundreds of thousands of soldiers to die for his **vanity**.  
+In trying to destroy Ukraine, Russia’s **despot** has gravely wounded his own country.  
+Despite **abysmal** governance, Pakistan’s **teeming** megacity absorbs young **masses**.  
+
+It turns out that even reheating a dish thoroughly doesn’t undo all the damage: that kills the bacteria, but the toxins they produce **linger**.  
 
 
 ## Words Explain   
@@ -182,8 +200,9 @@ They were totally **smitten** with each other.
 While derivatives of “do what you love” might yield a **figment** of happiness...  
 This old **equivocation** becomes the torchbearer to their poorness. And since money doesn't buy happiness, why save it?  
 
-
+They were totally **smitten** with each other.   
 
 ## Interesting  
 > Interesting, vivid, absurd, sensational words in sentences.  
 
+It's been repeatedly demonstrated that goals that are both challenging and specific get you to work harder and are more effective than goals that are more **amorphous** and general.   
