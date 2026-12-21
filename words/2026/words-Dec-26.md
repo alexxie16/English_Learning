@@ -40,6 +40,14 @@ coquette
 
 ## Special Words  
 
+**cathartic**  
+
+**capricious, whimsical**  
+
+**incumbent**  
+
+**overzealous**  
+
 **amorphous**  
 
 **credible**  
@@ -60,6 +68,10 @@ coquette
 
 ## Words Gallery  
 
+**Paper over, gloss over, once-over**  
+
+**brash, brusque, sassy**,   
+
 **dalliance, affair, sordid, infidelity, scandalous**,   
 
 **Syllabus, curriculum, pedagogy**  
@@ -72,14 +84,31 @@ coquette
 
 ## Regular Recordings  
 
-brass, brusque, sassy,   
+### Week 51   
+The **countervailing** view comes from behavioural economics, the intersection between economics and psychology.  
+He was arrested at the scene Friday and was awaiting **arraignment**.  
 
+**made the shortlist**.  
+**opening salvo**  
+
+Knowing that mum knows where you slept surely inhibits **nocturnal** adventures.  
+His marriage was going through a **rough patch**.  
+
+Because it's my **solemn duty** to "preserve, protect, and defend" the constitution.  
+**proctor duty**   
+
+Like lots of us, MSTR was **overzealous** about stacking Bitcoin when....   
+
+I present the Fastlane with **brash** cynicism.  
+Winners are **forged** at the Redline. What's the Redline? The Redline is pure, **unadulterated** commitment.  
+But it would be a **grave mistake** to leave philosophy only our scraps, only the leftover time we have when the workday is through.  
+It **dawned on me** that the Stoics were the victims of a **bum rap**, one that I myself had only recently helped promote.  
 
 Energy is the **substrate** of everything we call development.  
 
 Marcus Aurelius said, was how quickly you picked yourself up after you were **jarred** by circumstances.  
 
-### Week 51   
+### Week 50   
 
 You’re rude and **uncouth** and **presumptuous**.   
 
@@ -107,6 +136,15 @@ His voice was deep and **mellow**.
 They were totally **smitten** with each other.   
 
 ### Economist Newsletter  
+Bitcoin’s cryptographic **quandary** may be a **coup de grâce** for a dying project. -  
+
+
+In October a student-led opposition **routed** the government of Aleksandar Vucic, who for 14 years had presided over tightening media **gags**, the politicisation of the police, **grotesque** corruption and unseemly **chumminess** with the **Kremlin**.  
+
+Hungary shows that even after a decade and a half of authoritarian **creep** under a determined and skilful **demagogue**, voters can **reassert** themselves, and restore the kind of government that serves the people rather than **fleecing** them.  
+His **cronies** **amassed** gigantic fortunes, as Hungary became so corrupt that the EU curbed aid to the country.  
+He was **feted** at pro-Trump conferences in America, and held up as a Christian champion by J.D. Vance, America’s vice-president.   
+Hungarian voters, noting the Orban family’s **palatial** homes, disagreed.  
 
 Too many people **saunter** through life coasting in first gear and then wonder, how did I get here? -  
 Dictators often cultivate an **aura** of **infallibility**.  
@@ -118,6 +156,15 @@ It turns out that even reheating a dish thoroughly doesn’t undo all the damage
 
 
 ## Words Explain   
+
+maudlin  
+grouchy  
+
+rumpus   
+septum   
+condign  
+
+----  
 
 **Predilection**  
    - **Definition**: A preference or special liking for something; a bias in favor of something.  
@@ -205,4 +252,9 @@ They were totally **smitten** with each other.
 ## Interesting  
 > Interesting, vivid, absurd, sensational words in sentences.  
 
+It **dawned on me** that the Stoics were the victims of a **bum rap**, one that I myself had only recently helped promote.  
+
+Energy is the **substrate** of everything we call development.  
+
 It's been repeatedly demonstrated that goals that are both challenging and specific get you to work harder and are more effective than goals that are more **amorphous** and general.   
+
