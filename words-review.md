@@ -1,3 +1,8 @@
+## words-Dec-26.md ##  
+words/2026/words-Dec-26.md  
+Bitcoin’s cryptographic **quandary** may be a **coup de grâce** for a dying project. -  
+Too many people **saunter** through life **coasting in first gear** and then wonder, how did I get here? -  
+
 ## words-Nov-26.md ##  
 words/2026/words-Nov-26.md  
 We can't just **paper over** the problem. -  
@@ -31,6 +36,7 @@ Europe faces “civilisational **erasure**” as it is overrun by Muslim immigra
 
 ## words-Aug-26.md ##  
 words/2026/words-Aug-26.md  
+With her **voluptuous** figure, **sparkly** stage costumes and blond **bouffant** **wigs**, she was likened by the writer Chet Flippo to the Big Rock Candy Mountain, the Depression-era symbol of abundance. -  
 It never feels **lewd** and **lecherous**. -  
 He was **affable** at one moment, **choleric** the next. -  
 The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket**. -  

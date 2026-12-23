@@ -40,6 +40,8 @@ coquette
 
 ## Special Words  
 
+**prudent**  
+
 **cathartic**  
 
 **capricious, whimsical**  
@@ -62,6 +64,10 @@ coquette
 
 ## Verb Words  
 
+**Saunter**  
+
+**mediate**  
+
 **skirt**  
 
 **Ideate**  
@@ -83,6 +89,20 @@ coquette
 **faggot, pansy, sissy, lilac**  
 
 ## Regular Recordings  
+
+pitfall, drawback, downside, trade-off   
+
+hokey, hooey, cheesy, tacky   
+
+Don't try to eliminate the possibility of malicious behavior. Make malicious behavior **prohibitively** expensive.  
+
+Do **digestifs** help digestion? They might—were it not for the alcohol.  
+
+Don't touch your money, don't do anything, and it's **prudent**.   
+
+Most religions **posit** the existence of life after death.  
+Josef Albers **posited** a theory about the color red, and it always has **stuck with me**.  
+She was motivated solely by **self-interest**.   
 
 ### Week 51   
 The **countervailing** view comes from behavioural economics, the intersection between economics and psychology.  
@@ -124,7 +144,9 @@ The **inauguration** was set to resemble a **coronation**.
 He could not **efface** the impression from his mind.  
 
 
-## Week 49  
+### Week 49  
+
+Because these institutions cannot avoid **mediating** disputes, completely non-reversible transactions become impossible, which increases transaction costs and forces merchants to be **wary** of customers.   
 
 I didn't know you had company, I don't want to **impose**.  
 
@@ -136,8 +158,9 @@ His voice was deep and **mellow**.
 They were totally **smitten** with each other.   
 
 ### Economist Newsletter  
-Bitcoin’s cryptographic **quandary** may be a **coup de grâce** for a dying project. -  
+Forget the **legions**. It was concrete that made the Roman empire.  
 
+Bitcoin’s cryptographic **quandary** may be a **coup de grâce** for a dying project. -  
 
 In October a student-led opposition **routed** the government of Aleksandar Vucic, who for 14 years had presided over tightening media **gags**, the politicisation of the police, **grotesque** corruption and unseemly **chumminess** with the **Kremlin**.  
 
@@ -146,14 +169,13 @@ His **cronies** **amassed** gigantic fortunes, as Hungary became so corrupt that
 He was **feted** at pro-Trump conferences in America, and held up as a Christian champion by J.D. Vance, America’s vice-president.   
 Hungarian voters, noting the Orban family’s **palatial** homes, disagreed.  
 
-Too many people **saunter** through life coasting in first gear and then wonder, how did I get here? -  
+Too many people **saunter** through life **coasting in first gear** and then wonder, how did I get here? -  
 Dictators often cultivate an **aura** of **infallibility**.  
 When it turned out not to be, instead of **changing course** quickly, he doubled down, sending hundreds of thousands of soldiers to die for his **vanity**.  
 In trying to destroy Ukraine, Russia’s **despot** has gravely wounded his own country.  
 Despite **abysmal** governance, Pakistan’s **teeming** megacity absorbs young **masses**.  
 
-It turns out that even reheating a dish thoroughly doesn’t undo all the damage: that kills the bacteria, but the toxins they produce **linger**.  
-
+It turns out that even reheating a dish thoroughly doesn't undo all the damage: that kills the bacteria, but the toxins they produce **linger**.  
 
 ## Words Explain   
 
