@@ -40,6 +40,8 @@ coquette
 
 ## Special Words  
 
+**lofty**  
+
 **prudent**  
 
 **cathartic**  
@@ -74,6 +76,10 @@ coquette
 
 ## Words Gallery  
 
+**pitfall, drawback, downside, trade-off**   
+
+**hokey, hooey, cheesy, tacky**   
+
 **Paper over, gloss over, once-over**  
 
 **brash, brusque, sassy**,   
@@ -90,9 +96,7 @@ coquette
 
 ## Regular Recordings  
 
-pitfall, drawback, downside, trade-off   
-
-hokey, hooey, cheesy, tacky   
+**poltroon**, **scrooge**, **stooge**  
 
 Don't try to eliminate the possibility of malicious behavior. Make malicious behavior **prohibitively** expensive.  
 
@@ -180,6 +184,7 @@ It turns out that even reheating a dish thoroughly doesn't undo all the damage: 
 ## Words Explain   
 
 maudlin  
+
 grouchy  
 
 rumpus   
