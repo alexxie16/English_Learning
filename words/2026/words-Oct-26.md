@@ -250,15 +250,6 @@ Saddam Hussein had been captured **skulking** in a **spider hole**.
 
 ---  
 
-**Hooey**  
-   - **Definition**: Nonsense or foolishness; a term used to dismiss something as untrue or trivial.  
-   - **Common Usage**: Informal, often used in casual conversation.  
-   - **Examples**:  
-     - I can't believe you bought into that hooey!  
-     - His explanation was just a lot of hooey.  
-   - **Alternatives**: Nonsense, balderdash, drivel, rubbish, bunk.  
-
----  
 
 **Al Dente**  
    - **Definition**: Italian term meaning "to the tooth," referring to pasta that is cooked until firm to the bite.  
