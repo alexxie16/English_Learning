@@ -22,13 +22,7 @@ xxx
 
 ## Words with Questions  
 
-inquietude  
-
-Truculent  
-iconoclastic   
-
-mealy   
-smirch  
+shirk  
 
 brandish  
 gypsum  
@@ -78,11 +72,17 @@ coquette
 
 ## Words Gallery  
 
+penury, destitute, impoverished,   
+
+scrounge, scavenge,   
+
+**Pallid, palliative**,   
+
 **lanky, leggy, slender**.  
 **poltroon**, **scrooge**, **stooge**, **miser**  
 
 **pitfall, drawback, downside, trade-off**   
-**hokey, hooey, cheesy, tacky**   
+**hokey, hooey, cheesy, corny, tacky**   
 
 **Paper over, gloss over, once-over**  
 **brash, brusque, sassy**,   
@@ -97,7 +97,20 @@ coquette
 **faggot, pansy, sissy, lilac**  
 
 ## Regular Recordings  
+suave  
 
+**prudent, prudish**   
+**Condign, condemn, condole, condone**  
+
+It gonna **pay off** in a long run.  
+
+Despite macroeconomic uncertainties, many companies made a **tidy** profit in 2026.   
+Am AI the Asshole? People are turning to AI for personal advice. Possibly **inadvisibley**.  
+
+
+This is the thing you might get a little **miffed**.  
+
+The Slowlane guru's advice? A **palliative** “Stick to the plan.” Recommit. Rebuild.   
 
 Because if I didn't beat him, he wouldn't feel he **owe me one**.   
 
@@ -185,6 +198,12 @@ Despite **abysmal** governance, Pakistan’s **teeming** megacity absorbs young 
 It turns out that even reheating a dish thoroughly doesn't undo all the damage: that kills the bacteria, but the toxins they produce **linger**.  
 
 ## Words Explain   
+
+inquietude  
+Truculent  
+iconoclastic   
+mealy   
+smirch  
 
 ---   
 
@@ -334,6 +353,8 @@ They were totally **smitten** with each other.
 
 ## Interesting  
 > Interesting, vivid, absurd, sensational words in sentences.  
+
+The Slowlane guru's advice? A **palliative** “Stick to the plan.” Recommit. Rebuild.   
 
 Reticulum is designed around extremely constrained and **heterogeneous** links: the same logical network can bridge low-bandwidth LoRa or packet-radio links with much faster Ethernet or Internet connections.  
 
