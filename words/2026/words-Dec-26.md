@@ -75,11 +75,17 @@ coquette
 penury, destitute, impoverished,   
 
 scrounge, scavenge,   
+raunchy, squalid, squalor, sordid,   
+**gruesome, gory, horrify, terrifying, frightening, macabre, ghastly**  
+**ointment, balm, unguent, salve**,   
+contraband, bootleg, pirate, vinyl,   
+
+
 
 **Pallid, palliative**,   
 
 **lanky, leggy, slender**.  
-**poltroon**, **scrooge**, **stooge**, **miser**  
+**poltroon**, **scrooge**, **stooge**, **dastard**, **miser**  
 
 **pitfall, drawback, downside, trade-off**   
 **hokey, hooey, cheesy, corny, tacky**   
@@ -178,11 +184,18 @@ His voice was deep and **mellow**.
 They were totally **smitten** with each other.   
 
 ### Economist Newsletter  
+
+Exercise is an **apt** analogy because it also describes an enormous range of activities, each with different purposes.  
+Among our favourites are a **spooky comedy** series, an offbeat spy film, a **rollicking** **biopic** and a bonkbuster. -    
+Tales such as “The Whisper Man” were so awful that we felt our criticism should less be whispered than **bellowed**.  
+Why the sex in “Rivals” is more than mere **titillation**.  
+The world’s largest wine cellar is not where you’d expect. Meet the **plucky** grape-growers Vladimir Putin couldn't crush. -    
+
 Forget the **legions**. It was concrete that made the Roman empire.  
 
 Bitcoin’s cryptographic **quandary** may be a **coup de grâce** for a dying project. -  
 
-In October a student-led opposition **routed** the government of Aleksandar Vucic, who for 14 years had presided over tightening media **gags**, the politicisation of the police, **grotesque** corruption and unseemly **chumminess** with the **Kremlin**.  
+In October a student-led opposition **routed** the government of Aleksandar Vucic, who for 14 years had **presided** over tightening media **gags**, the politicisation of the police, **grotesque** corruption and **unseemly** **chumminess** with the **Kremlin**.  
 
 Hungary shows that even after a decade and a half of authoritarian **creep** under a determined and skilful **demagogue**, voters can **reassert** themselves, and restore the kind of government that serves the people rather than **fleecing** them.  
 His **cronies** **amassed** gigantic fortunes, as Hungary became so corrupt that the EU curbed aid to the country.  
@@ -199,6 +212,8 @@ It turns out that even reheating a dish thoroughly doesn't undo all the damage: 
 
 ## Words Explain   
 
+valorize  
+
 inquietude  
 Truculent  
 iconoclastic   
@@ -206,6 +221,15 @@ mealy
 smirch  
 
 ---   
+
+**Morose**  
+   - **Meaning:** Sullen, gloomy, or ill-tempered.  
+   - **Common Use:** It's moderately common to describe someone’s mood or attitude.  
+   - **Examples:**  
+     - He became morose after hearing the bad news.  
+     - The morose weather matched her mood.  
+   - **Alternatives:** Sullen, sulky, gloomy.  
+---  
 
 **Maudlin**  
 - **Definition**: Overly sentimental, emotional, or tearful, especially in a self-pitying or foolish way.  

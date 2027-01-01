@@ -217,14 +217,6 @@ Trump **revamps** "Schedule F," making it easier to cut federal workers.
      - The financial crisis was considered an economic cataclysm.  
    - **Alternatives:** Disaster, catastrophe, upheaval.  
 
-3. **Morose**  
-   - **Meaning:** Sullen, gloomy, or ill-tempered.  
-   - **Common Use:** It's moderately common to describe someone’s mood or attitude.  
-   - **Examples:**  
-     - He became morose after hearing the bad news.  
-     - The morose weather matched her mood.  
-   - **Alternatives:** Sullen, sulky, gloomy.  
-
 4. **Grunge**  
    - **Meaning:** A style or genre that emerged in the late 1980s associated with a messy or dirty look, and a music style typified by bands like Nirvana.  
    - **Common Use:** Fairly common, especially related to fashion or music.  

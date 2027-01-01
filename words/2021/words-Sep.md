@@ -88,7 +88,6 @@ I was **admitted** by a man servant, and shown into a **sumptuous** room where a
 I **entreat** you, give no place to despondency.  
 Imagination raises a man above the **humdrum** of life.  
 **bankroll**  
-**squalid**  
 
 He fears Australia is already China's **punching bag**.  
 At Voyager, we pride ourselves on **going against the grain**.  
