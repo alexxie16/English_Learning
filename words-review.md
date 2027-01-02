@@ -1,5 +1,7 @@
 ## words-Dec-26.md ##  
 words/2026/words-Dec-26.md  
+Among our favourites are a **spooky comedy** series, an offbeat spy film, a **rollicking** **biopic** and a bonkbuster. -  
+The world’s largest wine cellar is not where you’d expect. Meet the **plucky** grape-growers Vladimir Putin couldn't crush. -  
 Bitcoin’s cryptographic **quandary** may be a **coup de grâce** for a dying project. -  
 Too many people **saunter** through life **coasting in first gear** and then wonder, how did I get here? -  
 
@@ -20,7 +22,6 @@ You've allowed that boy to ride **roughshod** over you and everyone else in the 
 We cannot **vacillate** on the question of the party's leadership. -  
 To **extirpate** weeds is not only to destroy their visible parts but also to pull them out by the roots. -  
 Writers must sometimes opt for being **brusque** but effective instead of sympathetic but ignored. -  
-Anthropic’s IPO Prospectus Is a Fucking **Doozy**. -  
 But that sentiment is **pallid** compared with the anger now directed at Manchester City, which broke spending rules to become England’s most successful team, an independent commission **alleges**. -  
 If your moral calculations depend on predicting what the world will be like in the year 2300, there is a good chance they will be **hooey**. -  
 
@@ -36,6 +37,7 @@ Europe faces “civilisational **erasure**” as it is overrun by Muslim immigra
 
 ## words-Aug-26.md ##  
 words/2026/words-Aug-26.md  
+With her **voluptuous** figure, **sparkly** stage costumes and blond **bouffant** **wigs**, she was likened by the writer Chet Flippo to the Big Rock Candy Mountain, the Depression-era symbol of abundance. -  
 It never feels **lewd** and **lecherous**. -  
 He was **affable** at one moment, **choleric** the next. -  
 The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket**. -  
@@ -43,7 +45,6 @@ The battle for Hugo Boss. - A British **retail magnate** tries to go **upmarket*
 ## quit.md ##  
 book/quit.md  
 Worse yet, how are we supposed to learn if, when we do see them, we view them negatively, as people not worthy of our admiration, as cowards or **poltroons**? -  
-Despite the way grit and quit have been **pitted against** each other, they are actually two sides of the exact same decision. -  
 
 ## 4000-weeks.md ##  
 book/4000-weeks.md  

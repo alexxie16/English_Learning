@@ -71,16 +71,16 @@ coquette
 **Ideate**  
 
 ## Words Gallery  
+**prudent, prudish**   
+**Condign, condemn, condole, condone**  
 
-penury, destitute, impoverished,   
+**penury, destitute, impoverished**,   
 
-scrounge, scavenge,   
-raunchy, squalid, squalor, sordid,   
+**scrounge, scavenge**,   
+**raunchy, squalid, squalor, sordid**,   
 **gruesome, gory, horrify, terrifying, frightening, macabre, ghastly**  
 **ointment, balm, unguent, salve**,   
-contraband, bootleg, pirate, vinyl,   
-
-
+**contraband, bootleg, pirate, vinyl**,   
 
 **Pallid, palliative**,   
 
@@ -105,17 +105,14 @@ contraband, bootleg, pirate, vinyl,
 ## Regular Recordings  
 suave  
 
-**prudent, prudish**   
-**Condign, condemn, condole, condone**  
-
+I'll be more humble, less **bluster**.  
+We're definitely in a **transition** period.  
 It gonna **pay off** in a long run.  
 
 Despite macroeconomic uncertainties, many companies made a **tidy** profit in 2026.   
 Am AI the Asshole? People are turning to AI for personal advice. Possibly **inadvisibley**.  
 
-
 This is the thing you might get a little **miffed**.  
-
 The Slowlane guru's advice? A **palliative** “Stick to the plan.” Recommit. Rebuild.   
 
 Because if I didn't beat him, he wouldn't feel he **owe me one**.   
@@ -369,6 +366,8 @@ smirch
 
 ## Conversation  
 > Words I stumbled in real life or in media format that I can recall with an imagery.  
+
+Because if I didn't beat him, he wouldn't feel he **owe me one**.   
 
 While derivatives of “do what you love” might yield a **figment** of happiness...  
 This old **equivocation** becomes the **torchbearer** to their poorness. And since money doesn't buy happiness, why save it?  

@@ -56,7 +56,7 @@ Worse yet, how are we supposed to learn if, when we do see them, we view them ne
 
 > Highlight(orange) - Page 10 · Location 456  
 
-Despite the way grit and quit have been **pitted against** each other, they are actually two sides of the exact same decision. -  
+Despite the way grit and quit have been **pitted against** each other, they are actually two sides of the exact same decision.   
 
 > Highlight(orange) - Page 11 · Location 469  
 

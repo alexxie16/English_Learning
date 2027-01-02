@@ -172,7 +172,7 @@ CLARITY Act **cloture** vote failed. The air is coming out of the August Bitcoin
 
 While I am not the first to **chafe at** their combination of messianism, contempt for ordinary consumers.   
 
-Anthropic’s IPO Prospectus Is a Fucking **Doozy**. -    
+Anthropic’s IPO Prospectus Is a Fucking **Doozy**.   
 You know, something exactly **akin to** the “**rapture**” events that religious cultists believe are coming.  
 
 ### Week 40  
